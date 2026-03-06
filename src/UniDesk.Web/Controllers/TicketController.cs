@@ -10,13 +10,18 @@ namespace UniDesk.Web.Controllers
 
         public IActionResult Index()
         {
+
+            IEnumerable<Ticket> tickets = _ticketService.GetAllTickets();
+            ViewData["Tickets"] = tickets;
             return View();
+       
         }
 
         public IActionResult GetTickets()
         {
-            IEnumerable<Ticket> tickets = _ticketService.GetAllTickets();
-            return View(tickets);
+       
+            
+            return View();
         }
 
 

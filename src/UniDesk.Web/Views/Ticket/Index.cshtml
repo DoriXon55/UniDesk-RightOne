@@ -4,3 +4,42 @@
 <h1>@ViewData["Title"]</h1>
 
 <p>Lista Zgłoszeń</p>
+<table>
+    <tr>
+        <th>Id</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Status</th>
+        <th>Created at</th>
+    </tr>
+@foreach(var ticket in ViewData["Tickets"] as IEnumerable<Ticket> ?? Enumerable.Empty<Ticket>())
+{
+
+    
+  <tr>
+    <td>@ticket.Id</td>
+    <td>@ticket.Title</td>
+    <td>@ticket.Description</td>
+    <td>@switch(@ticket.TicketStatus)
+                {
+                    case Status.Rozpatrzony:
+                        <text>Rozpatrzony</text>
+                        break;
+                    case Status.WTrakcieRozpatrzenia:
+                        <text>W trakcie rozpatrzenia</text>
+                        break;
+                    case Status.Utworzony:
+                        <text>Utworzony</text>
+                        break;
+                    case Status.Zamknięty:
+                        <text>Zamknięty</text>
+                        break;
+                }
+            </td>
+    <td>@ticket.TicketCreatedAt</td>
+  </tr>
+  
+ 
+   
+}
+    </table>

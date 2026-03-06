@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 
 namespace UniDesk.Web.Models
 {
@@ -14,7 +15,9 @@ namespace UniDesk.Web.Models
     {
         public int Id { get; set; }
 
+        [Required(ErrorMessage="Tytuł nie może być pusty.")]
         public required string Title { get; set; } = string.Empty;
+        [Required(ErrorMessage = "Opis nie może być pusty.")]
         public required string Description { get; set; } = string.Empty;
 
         public  Status TicketStatus {get; set;}

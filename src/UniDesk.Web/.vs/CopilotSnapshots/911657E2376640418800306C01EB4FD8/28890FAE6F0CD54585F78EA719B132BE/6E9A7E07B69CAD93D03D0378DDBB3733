@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Ticket";
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Lista Zgłoszeń</p>
+
+@foreach(var ticket in ViewData["Tickets"] as IEnumerable<Ticket> ?? Enumerable.Empty<Ticket>())
+{
+    <p>@ticket.Id</p>
+}

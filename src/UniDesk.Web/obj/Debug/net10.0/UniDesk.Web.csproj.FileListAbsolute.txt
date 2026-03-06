@@ -83,8 +83,6 @@ C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\yug
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\vbi4ourolq-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\of9yemqpoe-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\jwcqvnoft3-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\1oeisitmi7-{0}-qrp4j4xlu9-qrp4j4xlu9.gz
-C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\yy2daponpd-{0}-qrp4j4xlu9-qrp4j4xlu9.gz
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\staticwebassets.development.json
@@ -96,3 +94,7 @@ C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\refint\UniDesk
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\UniDesk.Web.pdb
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\UniDesk.Web.genruntimeconfig.cache
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\ref\UniDesk.Web.dll
+C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\UniDesk.Web.sourcelink.json
+C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\scopedcss\Views\Ticket\Index.cshtml.rz.scp.css
+C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\1oeisitmi7-{0}-0597fiq0mo-0597fiq0mo.gz
+C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\yy2daponpd-{0}-0597fiq0mo-0597fiq0mo.gz
