@@ -45,7 +45,10 @@ namespace UniDesk.Web.Services
         public Ticket? GetTicketById(int ticketId)
         {
             var ticket = _tickets.Find(t => t.Id == ticketId);
-            if(ticket != null)
+
+            Console.WriteLine(ticket);
+
+            if (ticket != null)
             {
                 return ticket;
             } else

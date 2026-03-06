@@ -3,36 +3,72 @@
   "WorkspaceRootPath": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\ticket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\ticket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\ticket\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\ticket\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\ticket\\gettickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\ticket\\gettickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\ticket\\createticket.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\ticket\\createticket.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\ticket\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\ticket\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,32 +79,8 @@
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\ticket\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\ticket\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\repositories\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -87,16 +99,8 @@
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|c:\\users\\dorian\\desktop\\unidesk\\src\\unidesk.web\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{16934007-F2E4-1434-A65B-072A5CBDD09C}|UniDesk.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -106,15 +110,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "Controllers\\TicketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:44:45.849Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
@@ -127,124 +140,85 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Error.cshtml",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\Error.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\Error.cshtml",
-              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-05T17:47:35.115Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "Models\\ErrorViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T17:48:01Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T17:41:49.527Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TicketController.cs",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\TicketController.cs",
-              "RelativeDocumentMoniker": "Controllers\\TicketController.cs",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\TicketController.cs",
-              "RelativeToolTip": "Controllers\\TicketController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T17:44:45.849Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "TicketService.cs",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Services\\TicketService.cs",
-              "RelativeDocumentMoniker": "Services\\TicketService.cs",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Services\\TicketService.cs",
-              "RelativeToolTip": "Services\\TicketService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCwAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T20:16:12.256Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GetTickets.cshtml",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\GetTickets.cshtml",
-              "RelativeDocumentMoniker": "Views\\Ticket\\GetTickets.cshtml",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\GetTickets.cshtml",
-              "RelativeToolTip": "Views\\Ticket\\GetTickets.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-05T20:49:33.029Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Ticket.cs",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\Ticket.cs",
-              "RelativeDocumentMoniker": "Models\\Ticket.cs",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\Ticket.cs",
-              "RelativeToolTip": "Models\\Ticket.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T19:26:12.708Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Ticket\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml",
-              "RelativeToolTip": "Views\\Ticket\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAARAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Ticket\\Index.cshtml*",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwD4AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-05T17:56:19.4Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\About\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\About\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\About\\Index.cshtml",
-              "RelativeToolTip": "Views\\About\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-05T18:10:44.205Z",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Ticket\\Index.cshtml.css",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml.css",
+              "RelativeToolTip": "Views\\Ticket\\Index.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-06T10:05:05.918Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
+              "Title": "CreateTicket.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\CreateTicket.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ticket\\CreateTicket.cshtml",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\CreateTicket.cshtml",
+              "RelativeToolTip": "Views\\Ticket\\CreateTicket.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T19:08:10.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Services\\TicketService.cs",
+              "RelativeToolTip": "Services\\TicketService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T20:16:12.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ticket\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Details.cshtml",
+              "RelativeToolTip": "Views\\Ticket\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T20:49:48.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\Ticket.cs",
+              "RelativeToolTip": "Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:26:12.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -257,58 +231,33 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:41:49.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Index.cshtml.css",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml.css",
-              "RelativeDocumentMoniker": "Views\\Ticket\\Index.cshtml.css",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Index.cshtml.css",
-              "RelativeToolTip": "Views\\Ticket\\Index.cshtml.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-03-06T10:05:05.918Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Details.cshtml",
-              "RelativeDocumentMoniker": "Views\\Ticket\\Details.cshtml",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Ticket\\Details.cshtml",
-              "RelativeToolTip": "Views\\Ticket\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-05T20:49:48.114Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
               "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\_ViewStart.cshtml",
               "RelativeToolTip": "Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-05T17:50:24.057Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T17:41:34.354Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 10,
               "Title": "TicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Repositories\\TicketRepository.cs",
               "RelativeDocumentMoniker": "Repositories\\TicketRepository.cs",
@@ -316,23 +265,113 @@
               "RelativeToolTip": "Repositories\\TicketRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T20:15:11.041Z"
+              "WhenOpened": "2026-03-05T20:15:11.041Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T18:49:52.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-05T17:47:39.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:41:34.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T17:47:35.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "ITicketService.cs",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Services\\ITicketService.cs",
               "RelativeDocumentMoniker": "Services\\ITicketService.cs",
               "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Services\\ITicketService.cs",
               "RelativeToolTip": "Services\\ITicketService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T20:21:19.374Z"
+              "WhenOpened": "2026-03-05T20:21:19.374Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:48:01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T17:42:50.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "Views\\About\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T18:10:44.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "ITicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Repositories\\ITicketRepository.cs",
               "RelativeDocumentMoniker": "Repositories\\ITicketRepository.cs",
@@ -344,7 +383,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -356,7 +395,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
@@ -368,7 +407,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
@@ -380,19 +419,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Home\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Home\\Privacy.cshtml",
-              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-05T17:42:50.357Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "AboutController.cs",
               "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Controllers\\AboutController.cs",
               "RelativeDocumentMoniker": "Controllers\\AboutController.cs",
@@ -400,19 +427,8 @@
               "RelativeToolTip": "Controllers\\AboutController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T18:09:14.9Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "_Layout.cshtml.css",
-              "DocumentMoniker": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_Layout.cshtml.css",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
-              "ToolTip": "C:\\Users\\Dorian\\Desktop\\UniDesk\\src\\UniDesk.Web\\Views\\Shared\\_Layout.cshtml.css",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-03-05T17:47:39.372Z"
+              "WhenOpened": "2026-03-05T18:09:14.9Z",
+              "EditorCaption": ""
             }
           ]
         }

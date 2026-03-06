@@ -1,0 +1,20 @@
+﻿@model UniDesk.Web.Models.Ticket
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<form asp-action="CreateTicket" method="post">
+    <div>
+        <label>Tytuł:</label>
+        <input asp-for="Title" />
+        <span asp-validation-for="Title"></span>
+    </div>
+    <div>
+        <label>Opis:</label>
+        <input asp-for="Description" />
+        <span asp-validation-for="Description"></span>
+    </div>
+    <button type="submit" class="ms-2 btn btn-sm btn-info">Dodaj zgłoszenie</button>
+</form>

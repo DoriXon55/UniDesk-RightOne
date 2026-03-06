@@ -96,5 +96,5 @@ C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\UniDesk.Web.ge
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\ref\UniDesk.Web.dll
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\UniDesk.Web.sourcelink.json
 C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\scopedcss\Views\Ticket\Index.cshtml.rz.scp.css
-C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\1oeisitmi7-{0}-0597fiq0mo-0597fiq0mo.gz
-C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\yy2daponpd-{0}-0597fiq0mo-0597fiq0mo.gz
+C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\1oeisitmi7-{0}-sb4bzsczap-sb4bzsczap.gz
+C:\Users\Dorian\Desktop\UniDesk\src\UniDesk.Web\obj\Debug\net10.0\compressed\yy2daponpd-{0}-sb4bzsczap-sb4bzsczap.gz

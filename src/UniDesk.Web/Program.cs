@@ -37,5 +37,10 @@ app.MapControllerRoute(
     defaults: new { controller = "About", action = "Index" },
     pattern: "about").WithStaticAssets();
 
+app.MapControllerRoute(
+    name: "ticket",
+    defaults: new { controller = "Ticket", action = "Details" },
+    pattern: "{controller=Ticket}/{action=Details}/{id?}").WithStaticAssets();
+
 
 app.Run();

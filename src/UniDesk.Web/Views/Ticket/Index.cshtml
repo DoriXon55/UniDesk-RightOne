@@ -1,45 +1,76 @@
-﻿@{
+﻿@using UniDesk.Web.Models
+@model IEnumerable<Ticket>
+
+
+@{
     ViewData["Title"] = "Ticket";
+
+
+
 }
 <h1>@ViewData["Title"]</h1>
 
 <p>Lista Zgłoszeń</p>
-<table>
+
+<form method="get" asp-action="Index">
+    <input type="text" name="searchQuery" placeholder="Szukaj ticketu..." />
+    <button type="submit" class="ms-2 btn btn-sm btn-info">Szukaj</button>
+</form>
+
+
+<table class="table">
     <tr>
-        <th>Id</th>
-        <th>Title</th>
-        <th>Description</th>
+        <th>Identyfikator</th>
+        <th>Tytuł</th>
+        <th>Opis</th>
         <th>Status</th>
-        <th>Created at</th>
+        <th>Data zgłoszenia</th>
+        <th>Więcej</th>
+
     </tr>
-@foreach(var ticket in ViewData["Tickets"] as IEnumerable<Ticket> ?? Enumerable.Empty<Ticket>())
+@foreach(var ticket in Model)
 {
+    
+            string rowClass = "";
+            string statusText = "";
+
+            switch(ticket.TicketStatus)
+            {
+                case Status.Rozpatrzony:
+                    rowClass = "table-success"; 
+                    statusText = "Rozpatrzony";
+                    break;
+                case Status.WTrakcieRozpatrzenia:
+                    rowClass = "table-warning"; 
+                    statusText = "W trakcie rozpatrzenia";
+                    break;
+                case Status.Utworzony:
+                    rowClass = "table-primary";
+                    statusText = "Utworzony";
+                    break;
+                case Status.Zamknięty:
+                    rowClass = "table-secondary";
+                    statusText = "Zamknięty";
+                    break;
+            }
+        
+
 
     
-  <tr>
+  <tr class="@rowClass">
     <td>@ticket.Id</td>
     <td>@ticket.Title</td>
     <td>@ticket.Description</td>
-    <td>@switch(@ticket.TicketStatus)
-                {
-                    case Status.Rozpatrzony:
-                        <text>Rozpatrzony</text>
-                        break;
-                    case Status.WTrakcieRozpatrzenia:
-                        <text>W trakcie rozpatrzenia</text>
-                        break;
-                    case Status.Utworzony:
-                        <text>Utworzony</text>
-                        break;
-                    case Status.Zamknięty:
-                        <text>Zamknięty</text>
-                        break;
-                }
-            </td>
+    <td>@statusText</td>
     <td>@ticket.TicketCreatedAt</td>
+            <td><a asp-action="Details" asp-route-ticketId="@ticket.Id" class="ms-2 btn btn-sm btn-info">Szczegóły</a></td>
   </tr>
   
  
    
 }
     </table>
+
+<form method="get">
+    <button type="submit" class="ms-2 btn btn-sm btn-info" asp-action="CreateTicket">Utwórz zgłoszenie</button>
+</form>
